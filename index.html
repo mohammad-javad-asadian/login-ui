@@ -1,10 +1,61 @@
 <!doctype html>
-<html lang="en">
+<html lang="fa" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./public/style/app.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=password_2_off"
+    />
+
     <title>login</title>
   </head>
-  <body></body>
+  <body class="w-screen h-screen flex items-center justify-center">
+    <main
+      class="shadow-2xl flex items-center justify-center flex-col gap-5 p-5 rounded-2xl"
+    >
+      <h1 class="font-bold text-2xl cursor-default">صفحه ورود فروشگاه</h1>
+      <p class="font-light cursor-default">
+        برای ورود اطلاعات مورد نظر را وارد کنید
+      </p>
+      <form action="#" class="flex items-center justify-center flex-col gap-5">
+        <input
+          type="text"
+          placeholder="نام کاربری"
+          id="txtUserName"
+          class="border-0 px-8 py-2 outline-2 outline-gray-900 rounded-2xl pr-3 font-light hover:outline-gray-300 transition-all"
+        />
+        <span
+          class="text-[12px] text-red-600 font-light"
+          id="errorUserName"
+        ></span>
+        <div class="flex items-center justify-center gap-2">
+          <input
+            type="password"
+            placeholder="رمز عبور"
+            id="txtPasswordUser"
+            class="border-0 px-1 py-2 outline-2 outline-gray-900 rounded-2xl pr-3 font-light hover:outline-gray-300 transition-all"
+          />
+          <span
+            id="iconShowPassword"
+            class="material-symbols-outlined cursor-default"
+            >password_2_off</span
+          >
+        </div>
+        <span
+          class="text-[12px] text-red-600 font-light"
+          id="errorUserPassword"
+        ></span>
+        <a
+          id="btnNext"
+          href="#"
+          class="bg-gray-400 text-white py-2 px-10 rounded-2xl hover:bg-gray-800 transition-all"
+        >
+          ورود
+        </a>
+      </form>
+    </main>
+  </body>
+  <script src="./js/app.js"></script>
 </html>
