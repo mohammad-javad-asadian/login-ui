@@ -23,7 +23,7 @@ iconShowPassword.addEventListener('click', () => {
 })
 
 btnNext.addEventListener('click', () => {
-    txtUserName.value == 'admin' && txtPasswordUser.value == '123' ? btnNext.setAttribute('href', '../page/home.html') : alert('اطلاعات خواسته شده را وارد کنید.')
+    txtUserName.value == 'admin' && txtPasswordUser.value == '123' ? btnNext.setAttribute('href', 'page/home.html') : alert('اطلاعات خواسته شده را وارد کنید.')
 })
 txtUserName.addEventListener('keyup', (el) => {
     el.target.value == 'admin' ? errorUserName.innerHTML = 'نام کاربری معتبر است' : errorUserName.innerHTML = "نام کاربری نامعتبر است"
